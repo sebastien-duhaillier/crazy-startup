@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Startup Absurde</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Bouton de changement de thème -->
+    <button id="theme-toggle" class="theme-toggle" title="Changer le thème">🌓</button>
+    
+    <!-- Panneau de statistiques -->
+    <div id="stats-panel" class="stats-panel">
+        <div><strong>Startups générées:</strong> <span id="generated-count">0</span></div>
+        <div><strong>Licornes potentielles:</strong> <span id="unicorn-count">0</span></div>
+        <div><strong>Valuation totale:</strong> <span id="total-valuation">0€</span></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>🚀 Générateur de Startup Absurde</h1>
+            <p>Créez la prochaine licorne technologique... complètement folle !</p>
+        </header>
+
+        <main>
+            <div class="generator-section">
+                <button id="generate-btn" class="generate-button">
+                    🎲 Générer une startup
+                </button>
+                <div class="generator-options">
+                    <button id="presentation-mode" class="action-btn">🎪 Mode Présentation</button>
+                </div>
+            </div>
+
+            <div id="startup-result" class="result-section">
+                <!-- Résultat généré ici -->
+            </div>
+
+            <div class="actions" id="actions" style="display: none;">
+                <button id="copy-btn" class="action-btn">📋 Copier</button>
+                <button id="share-btn" class="action-btn">🔗 Partager</button>
+                <button id="download-btn" class="action-btn">💾 Télécharger</button>
+                <button id="generate-logo" class="action-btn">🎨 Logo SVG</button>
+                <button id="generate-pitch" class="action-btn">🎤 Pitch Elevator</button>
+                <button id="rescue-startup" class="action-btn" style="display: none; background: #10b981;">🦸‍♂️ Tenter un sauvetage</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with 💡 and a lot of ☕</p>
+        </footer>
+    </div>
+
+    <!-- Scripts modulaires -->
+    <!-- Utilitaires -->
+    <script src="js/utils/helpers.js"></script>
+    
+    <!-- Données et générateur principal -->
+    <script src="js/core/data.js"></script>
+    <script src="js/core/generator.js"></script>
+    <script src="js/core/state.js"></script>
+    
+    <!-- Système de crise -->
+    <script src="js/crisis/manager.js"></script>
+    <script src="js/crisis/rescue.js"></script>
+    
+    <!-- Interface utilisateur -->
+    <script src="js/ui/manager.js"></script>
+    <script src="js/ui/effects.js"></script>
+    
+    <!-- Contrôleur et événements -->
+    <script src="js/core/controller.js"></script>
+    <script src="js/core/events.js"></script>
+</body>
+</html>
